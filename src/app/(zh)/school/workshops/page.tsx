@@ -23,10 +23,10 @@ export default function Page() {
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {list.map((w) => (
             <Link key={w.slug} href={routePath(`school.workshops.${w.slug}`, "zh")!}
-              className="rounded border border-gray-line bg-panel p-6">
+              className="rounded border border-line bg-panel p-6">
               <h2 className="text-xl font-bold">{w.title}</h2>
-              {w.date && <p className="mt-1 text-sm text-red">{w.date}</p>}
-              <p className="mt-2 text-sm text-gray">{w.description}</p>
+              {w.date && <p className="mt-1 text-sm text-brand-ink">{w.date}</p>}
+              <p className="mt-2 text-sm text-muted">{w.description}</p>
             </Link>
           ))}
         </div>

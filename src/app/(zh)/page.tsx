@@ -13,11 +13,11 @@ export default function Home() {
     <>
       <SiteHeader area="home" lang="zh" routeKey="home" />
       <main>
-        <section className="relative bg-black px-6 py-28 text-center">
+        <section className="relative bg-canvas px-6 py-28 text-center">
           <div className="mx-auto max-w-[1180px]">
-            <div className="font-display text-xs tracking-[0.3em] text-red">SINCE 2009 · TAIPEI, TAIWAN</div>
+            <div className="font-display text-xs tracking-[0.3em] text-brand-ink">SINCE 2009 · TAIPEI, TAIWAN</div>
             <h1 className="mt-4 font-display text-5xl md:text-7xl">IP LOCKERS</h1>
-            <p className="mx-auto mt-6 max-w-xl text-gray">
+            <p className="mx-auto mt-6 max-w-xl text-muted">
               台灣指標性職業街舞團體，與屬於舞者的訓練教室。
             </p>
           </div>
@@ -25,18 +25,18 @@ export default function Home() {
 
         <Section>
           <div className="grid gap-6 md:grid-cols-2">
-            <Link href="/team/" className="block rounded border border-gray-line bg-panel p-8 transition hover:border-red">
-              <span className="font-display text-xs tracking-[0.2em] text-red">DANCE TEAM</span>
+            <Link href="/team/" className="block rounded border border-line bg-panel p-8 transition hover:border-brand">
+              <span className="font-display text-xs tracking-[0.2em] text-brand-ink">DANCE TEAM</span>
               <h2 className="mt-2 text-2xl font-bold">舞團</h2>
-              <p className="mt-3 text-sm text-gray">團隊故事、賽事戰績、FUNKDATION 與合作接洽。</p>
+              <p className="mt-3 text-sm text-muted">團隊故事、賽事戰績、FUNKDATION 與合作接洽。</p>
             </Link>
-            <div className="rounded border border-gray-line bg-panel p-8 transition hover:border-red">
+            <div className="rounded border border-line bg-panel p-8 transition hover:border-brand">
               <Link href="/school/" className="block">
-                <span className="font-display text-xs tracking-[0.2em] text-red">TRAINING SKOOL</span>
+                <span className="font-display text-xs tracking-[0.2em] text-brand-ink">TRAINING SKOOL</span>
                 <h2 className="mt-2 text-2xl font-bold">教室</h2>
-                <p className="mt-3 text-sm text-gray">IP LOCKERS Training Skool，位於萬華的訓練空間。</p>
+                <p className="mt-3 text-sm text-muted">IP LOCKERS Training Skool，位於萬華的訓練空間。</p>
               </Link>
-              <Link href="/school/rental/" className="mt-4 inline-block text-sm text-red underline">場地租借</Link>
+              <Link href="/school/rental/" className="mt-4 inline-block text-sm text-brand-ink underline">場地租借</Link>
             </div>
           </div>
         </Section>
@@ -45,10 +45,10 @@ export default function Home() {
           <Section eyebrow="NEWS" title="最新消息" alt testId="announcements">
             <ul className="space-y-4">
               {announcements.map((a) => (
-                <li key={`${a.date}-${a.title.zh}`} className="border-b border-gray-line pb-4">
-                  <span className="text-xs text-gray">{a.date}</span>
+                <li key={`${a.date}-${a.title.zh}`} className="border-b border-line pb-4">
+                  <span className="text-xs text-muted">{a.date}</span>
                   <h3 className="font-bold">{a.title.zh}</h3>
-                  <p className="text-sm text-gray">{a.body.zh}</p>
+                  <p className="text-sm text-muted">{a.body.zh}</p>
                 </li>
               ))}
             </ul>

@@ -25,11 +25,11 @@ export default function SchoolBlocks({
         {BLOCKS.filter((b) => visibility[b.key]).map((b) => {
           const subs = sub(b.key).filter((s) => visibility[`${b.key}.${s.slug}`] !== false);
           return (
-            <div key={b.key} data-testid={`block-${b.key}`} className="rounded border border-gray-line bg-panel p-6">
+            <div key={b.key} data-testid={`block-${b.key}`} className="rounded border border-line bg-panel p-6">
               <h2 className="text-xl font-bold">
                 <Link href={routePath(b.key, "zh")!}>{b.label}</Link>
               </h2>
-              <p className="mt-2 text-sm text-gray">{b.desc}</p>
+              <p className="mt-2 text-sm text-muted">{b.desc}</p>
               {subs.length > 0 && (
                 <ul className="mt-3 space-y-1 text-sm">
                   {subs.map((s) => (

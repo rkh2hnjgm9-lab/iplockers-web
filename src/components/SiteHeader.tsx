@@ -43,36 +43,36 @@ export default function SiteHeader({
 
   const links = items.map((i) => (
     <Link key={i.key} href={routePath(i.key, lang) ?? routePath(i.key, "zh")!}
-      className="block py-2 text-sm text-white/80 hover:text-white md:py-0">
+      className="block py-2 text-sm text-ink/80 hover:text-ink md:py-0">
       {i[lang]}
     </Link>
   ));
 
   return (
-    <header className="sticky top-0 z-50 border-b border-gray-line bg-black/95 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-line bg-canvas/95 backdrop-blur">
       <nav className="mx-auto flex max-w-[1180px] items-center justify-between gap-6 px-6 py-4">
         <Link href={homeHref} className="font-display text-lg tracking-wide">
-          {site.name}{area === "school" ? <span className="ml-2 text-xs text-gray">Training Skool</span> : null}
+          {site.name}{area === "school" ? <span className="ml-2 text-xs text-muted">Training Skool</span> : null}
         </Link>
         <div className="hidden items-center gap-6 md:flex">
           {links}
           {area !== "home" && (
-            <Link href="/" className="text-xs text-gray hover:text-white">{lang === "zh" ? "回入口" : "Portal"}</Link>
+            <Link href="/" className="text-xs text-muted hover:text-ink">{lang === "zh" ? "回入口" : "Portal"}</Link>
           )}
           {mirror && (
-            <Link href={mirror} className="rounded border border-gray-line px-2 py-1 text-xs hover:border-red">
+            <Link href={mirror} className="rounded border border-line px-2 py-1 text-xs hover:border-brand">
               {lang === "zh" ? "EN" : "中文"}
             </Link>
           )}
         </div>
         <details className="relative md:hidden">
           <summary className="cursor-pointer list-none text-sm">{lang === "zh" ? "選單" : "Menu"}</summary>
-          <div className="absolute right-0 mt-3 w-48 rounded border border-gray-line bg-panel px-4 py-2">
+          <div className="absolute right-0 mt-3 w-48 rounded border border-line bg-panel px-4 py-2">
             {links}
             {area !== "home" && (
-              <Link href="/" className="block py-2 text-sm text-gray">{lang === "zh" ? "回入口" : "Portal"}</Link>
+              <Link href="/" className="block py-2 text-sm text-muted">{lang === "zh" ? "回入口" : "Portal"}</Link>
             )}
-            {mirror && <Link href={mirror} className="block py-2 text-sm text-red">{lang === "zh" ? "EN" : "中文"}</Link>}
+            {mirror && <Link href={mirror} className="block py-2 text-sm text-brand-ink">{lang === "zh" ? "EN" : "中文"}</Link>}
           </div>
         </details>
       </nav>

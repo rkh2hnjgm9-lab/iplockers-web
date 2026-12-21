@@ -5,7 +5,7 @@ import { useState } from "react";
 export default function VideoCard({ id, title, lang }: { id: string; title: string; lang: "zh" | "en" }) {
   const [playing, setPlaying] = useState(false);
   return (
-    <div data-yt={id} className="relative aspect-video overflow-hidden rounded border border-gray-line bg-panel">
+    <div data-yt={id} className="relative aspect-video overflow-hidden rounded border border-line bg-panel">
       {playing ? (
         <iframe
           className="absolute inset-0 h-full w-full"
@@ -23,10 +23,10 @@ export default function VideoCard({ id, title, lang }: { id: string; title: stri
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" className="h-full w-full object-cover" />
-          <span className="absolute left-1/2 top-1/2 flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-red text-xl transition group-hover:scale-110">
+          <span className="absolute left-1/2 top-1/2 flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-brand text-xl transition group-hover:scale-110">
             &#9658;
           </span>
-          <span className="absolute inset-x-0 bottom-0 bg-black/70 px-3 py-2 text-left text-sm">{title}</span>
+          <span className="absolute inset-x-0 bottom-0 bg-black/70 px-3 py-2 text-left text-sm text-white">{title}</span>
         </button>
       )}
     </div>

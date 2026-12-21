@@ -6,12 +6,12 @@ export default function AnnouncementBar({ items, lang }: { items: Announcement[]
   if (!a) return null;
   const text = (
     <span className="mx-8 inline-block whitespace-nowrap">
-      <span className="mr-3 rounded bg-red px-2 py-0.5 text-xs font-bold">{a.title[lang]}</span>
+      <span className="mr-3 rounded bg-brand px-2 py-0.5 text-xs font-bold">{a.title[lang]}</span>
       {a.body[lang]}
     </span>
   );
   const inner = (
-    <div className="overflow-hidden border-y border-red/60 bg-panel py-3 text-sm" data-testid="announcement-bar">
+    <div className="overflow-hidden border-y border-brand/60 bg-panel py-3 text-sm" data-testid="announcement-bar">
       {text}
     </div>
   );

@@ -26,7 +26,7 @@
 ## 圖片規則
 - 放在 `public/assets/img/`
 - 寬度 ≤ 1800px、檔案 ≤ 700KB
-- 黑底圖的黑必須是 `#0a0a0a`（與網站底色一致）
+- 網站配色沿用教室預約系統淺色模式（見 `src/app/globals.css` 的 @theme）；圖片若要與底色融合，底色用米白 `#E8E5DF`
 
 ## 上線流程
 1. 從 main 開新分支（例：`content/add-video-2027`）。

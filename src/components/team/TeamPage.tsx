@@ -58,8 +58,8 @@ function ContactCards({ lang }: { lang: Lang }) {
   return (
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {cards.map((c) => (
-        <div key={c.h} className="rounded border border-gray-line bg-panel p-5">
-          <h3 className="font-display text-xs tracking-[0.2em] text-red">{c.h}</h3>
+        <div key={c.h} className="rounded border border-line bg-panel p-5">
+          <h3 className="font-display text-xs tracking-[0.2em] text-brand-ink">{c.h}</h3>
           <div className="mt-2 break-all">{c.node}</div>
         </div>
       ))}
@@ -83,8 +83,8 @@ function SectionBody({ s, lang }: { s: PageSection; lang: Lang }) {
         <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
           {parsePairs(s.body).map(([n, label]) => (
             <div key={label} className="text-center">
-              <div className="font-display text-4xl text-red">{n}</div>
-              <div className="mt-1 text-sm text-gray">{label}</div>
+              <div className="font-display text-4xl text-brand-ink">{n}</div>
+              <div className="mt-1 text-sm text-muted">{label}</div>
             </div>
           ))}
         </div>
@@ -104,10 +104,10 @@ function SectionBody({ s, lang }: { s: PageSection; lang: Lang }) {
       return (
         <div className="grid gap-8 md:grid-cols-2">
           <div>
-            <ul className="divide-y divide-gray-line border-y border-gray-line">
+            <ul className="divide-y divide-line border-y border-line">
               {(f.details ?? []).map((d, i) => (
                 <li key={i} className="flex gap-4 py-3">
-                  <span className="w-16 shrink-0 font-bold text-red">{d.k[lang]}</span>
+                  <span className="w-16 shrink-0 font-bold text-brand-ink">{d.k[lang]}</span>
                   <span>{d.v[lang]}</span>
                 </li>
               ))}
@@ -130,13 +130,13 @@ function SectionBody({ s, lang }: { s: PageSection; lang: Lang }) {
             title={L[lang].formTitle}
             width="100%"
             height="900"
-            className="mt-6 border border-gray-line bg-white"
+            className="mt-6 border border-line bg-white"
           />
           <div className="mt-6 flex flex-wrap gap-4">
             <a href={`mailto:${site.email}?subject=${encodeURIComponent(L[lang].subject)}`}
-              className="rounded bg-red px-5 py-3 text-sm font-bold">{L[lang].email}</a>
+              className="rounded bg-brand px-5 py-3 text-sm font-bold">{L[lang].email}</a>
             <a href={`tel:${site.phone.replace(/\s/g, "")}`}
-              className="rounded border border-gray-line px-5 py-3 text-sm font-bold">{L[lang].call}</a>
+              className="rounded border border-line px-5 py-3 text-sm font-bold">{L[lang].call}</a>
           </div>
         </>
       );
@@ -159,19 +159,19 @@ export default function TeamPage({ pageKey, lang }: { pageKey: TeamPageKey; lang
     <>
       <SiteHeader area="team" lang={lang} routeKey={key} />
       <main>
-        <section className={`bg-black px-6 ${isHome ? "py-28 text-center" : "py-16"}`}>
+        <section className={`bg-canvas px-6 ${isHome ? "py-28 text-center" : "py-16"}`}>
           <div className="mx-auto max-w-[1180px]">
-            {page.eyebrow && <div className="font-display text-xs tracking-[0.3em] text-red">{page.eyebrow}</div>}
+            {page.eyebrow && <div className="font-display text-xs tracking-[0.3em] text-brand-ink">{page.eyebrow}</div>}
             <h1 className={`mt-4 font-display ${isHome ? "text-5xl md:text-7xl" : "text-4xl md:text-5xl"}`}>{page.title || "IP LOCKERS"}</h1>
             {page.lead && (
-              <div className={`mt-6 max-w-2xl text-gray ${isHome ? "mx-auto" : ""}`}>
+              <div className={`mt-6 max-w-2xl text-muted ${isHome ? "mx-auto" : ""}`}>
                 <Prose md={page.lead} />
               </div>
             )}
             {isHome && (
               <div className="mt-8 flex flex-wrap justify-center gap-4">
-                <Link href={aboutHref} className="rounded border border-gray-line px-5 py-3 text-sm font-bold">{L[lang].about}</Link>
-                <Link href={contactHref} className="rounded bg-red px-5 py-3 text-sm font-bold">{L[lang].contact}</Link>
+                <Link href={aboutHref} className="rounded border border-line px-5 py-3 text-sm font-bold">{L[lang].about}</Link>
+                <Link href={contactHref} className="rounded bg-brand px-5 py-3 text-sm font-bold">{L[lang].contact}</Link>
               </div>
             )}
           </div>
@@ -182,10 +182,10 @@ export default function TeamPage({ pageKey, lang }: { pageKey: TeamPageKey; lang
           const alt = i % 2 === 1;
           if (s.id === "cta") {
             return (
-              <section key={i} className="bg-red px-6 py-16 text-center">
+              <section key={i} className="bg-brand px-6 py-16 text-center">
                 <h2 className="text-2xl font-bold md:text-3xl">{s.title}</h2>
                 <div className="mx-auto mt-3 max-w-xl"><Prose md={s.body} /></div>
-                <Link href={contactHref} className="mt-6 inline-block rounded bg-black px-6 py-3 text-sm font-bold">{L[lang].cta}</Link>
+                <Link href={contactHref} className="mt-6 inline-block rounded bg-ink px-6 py-3 text-sm font-bold text-brand">{L[lang].cta}</Link>
               </section>
             );
           }

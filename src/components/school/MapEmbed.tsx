@@ -12,7 +12,7 @@ export default function MapEmbed() {
       height="420"
       loading="lazy"
       referrerPolicy="no-referrer-when-downgrade"
-      className="border border-gray-line"
+      className="border border-line"
     />
   );
 }

@@ -11,11 +11,11 @@ export default function SchoolLayout({
     <>
       <SiteHeader area="school" lang="zh" routeKey={routeKey} />
       <main>
-        <section className="bg-black px-6 py-16">
+        <section className="bg-canvas px-6 py-16">
           <div className="mx-auto max-w-[1180px]">
-            <div className="font-display text-xs tracking-[0.3em] text-red">IP LOCKERS TRAINING SKOOL</div>
+            <div className="font-display text-xs tracking-[0.3em] text-brand-ink">IP LOCKERS TRAINING SKOOL</div>
             <h1 className="mt-4 text-4xl font-bold md:text-5xl">{title || "IP LOCKERS Training Skool"}</h1>
-            {lead && <div className="mt-6 max-w-2xl text-gray"><Prose md={lead} /></div>}
+            {lead && <div className="mt-6 max-w-2xl text-muted"><Prose md={lead} /></div>}
           </div>
         </section>
         {children}
