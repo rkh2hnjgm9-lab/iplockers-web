@@ -1,0 +1,28 @@
+title: { zh: FUNKDATION 肆屆, en: FUNKDATION Vol. 4 }
+description:
+  zh: 全台最大鎖舞盛會。這不僅是一場比賽，更是一個文化交流的樞紐，我們看見台灣街舞豐沛的在地能量，渴望為這股力量搭建一個能被世界看見的舞台。
+  en: Taiwan's largest Locking dance battle event. This isn't just a competition, it's a hub for cultural exchange. We see the vibrant local energy of Taiwan's street dance scene, and we want to build it a stage the world can see.
+link: /team/funkdation/
+image: assets/img/funkdation.jpg
+details:
+  - { k: { zh: 時間, en: Date }, v: { zh: 2026 年 11 月 8 日, en: "November 8, 2026" } }
+  - { k: { zh: 地點, en: Venue }, v: { zh: 大稻埕戲苑, en: Dadaocheng Theater } }
+  - k: { zh: 參賽, en: Crews }
+    v: { zh: 12 組團隊參與，門票完售, en: "12 crews took part, tickets sold out" }
+  - k: { zh: 冠軍, en: Champion }
+    v: { zh: IP Lockers（決賽勝 Da Phantom）, en: IP Lockers (defeated Da Phantom in the final) }
+  - k: { zh: 陣容, en: Lineup }
+    v: { zh: 已連續三屆成功邀請來自香港、韓國、日本的頂尖舞者擔任評審與嘉賓, en: "Top dancers from Hong Kong, Korea, and Japan have judged for three consecutive years" }
+editions:
+  - label: { zh: 2023.4.2 — 第一屆, en: 2023.4.2 — Vol. 1 }
+    stats: { zh: 參與 100・觀眾 200, en: 100 competitors・200 attendees }
+    value: 33
+  - label: { zh: 2024.4.14 — 第二屆, en: 2024.4.14 — Vol. 2 }
+    stats: { zh: 參與 100・觀眾 300, en: 100 competitors・300 attendees }
+    value: 50
+  - label: { zh: 2025.5.11 — 第三屆, en: 2025.5.11 — Vol. 3 }
+    stats: { zh: 參與 150・觀眾 400, en: 150 competitors・400 attendees }
+    value: 66
+  - label: { zh: 2026.11.8 — 第四屆, en: 2026.11.8 — Vol. 4 }
+    stats: { zh: 12 組團隊・門票完售, en: 12 crews・Sold out }
+    value: 100

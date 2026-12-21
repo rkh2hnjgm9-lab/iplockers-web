@@ -1,0 +1,7 @@
+home: public
+team: public
+team.about: noindex
+team.training: hidden
+school: public
+school.rental: noindex
+school.workshops: hidden

@@ -1,0 +1,23 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      CI: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      # build 測試（tests/build.test.ts）下一步 npm run build 已涵蓋，CI 略過避免重複建置
+      - run: npx vitest run --exclude tests/build.test.ts
+      # build 內含 validate、prune-hidden、check:build
+      - run: npm run build

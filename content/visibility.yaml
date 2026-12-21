@@ -1,0 +1,19 @@
+# hidden | noindex | public
+home: public
+team: public
+team.about: public
+team.highlights: public
+team.funkdation: public
+team.contact: public
+team.training: hidden
+team.announcements: hidden
+school: public
+school.rental: public
+school.location: public
+school.dance: hidden
+school.training: hidden
+school.training.group: hidden
+school.training.private: hidden
+school.workshops: hidden
+school.coaches: hidden
+school.faq: hidden

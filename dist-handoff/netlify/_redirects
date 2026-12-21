@@ -1,0 +1,22 @@
+# 由 scripts/gen-redirects.ts 產生，請勿手改（npm run gen:redirects）
+/  https://iplockers.net/team/  301!
+/index.html  https://iplockers.net/team/  301!
+/about.html  https://iplockers.net/team/about/  301!
+/about  https://iplockers.net/team/about/  301!
+/programs.html  https://iplockers.net/team/funkdation/  301!
+/programs  https://iplockers.net/team/funkdation/  301!
+/highlights.html  https://iplockers.net/team/highlights/  301!
+/highlights  https://iplockers.net/team/highlights/  301!
+/contact.html  https://iplockers.net/team/contact/  301!
+/contact  https://iplockers.net/team/contact/  301!
+/en/  https://iplockers.net/en/team/  301!
+/en  https://iplockers.net/en/team/  301!
+/en/index.html  https://iplockers.net/en/team/  301!
+/en/about.html  https://iplockers.net/en/team/about/  301!
+/en/about  https://iplockers.net/en/team/about/  301!
+/en/programs.html  https://iplockers.net/en/team/funkdation/  301!
+/en/programs  https://iplockers.net/en/team/funkdation/  301!
+/en/highlights.html  https://iplockers.net/en/team/highlights/  301!
+/en/highlights  https://iplockers.net/en/team/highlights/  301!
+/en/contact.html  https://iplockers.net/en/team/contact/  301!
+/en/contact  https://iplockers.net/en/team/contact/  301!

@@ -1,0 +1,16 @@
+* @rkh2hnjgm9-lab
+/content/team/
+/content/visibility.yaml @rkh2hnjgm9-lab
+/content/site.yaml @rkh2hnjgm9-lab
+
+# 圖片檔無擁有者（夥伴可自行合併）；其他類型（svg/html 等）仍由 * 擁有
+/public/assets/img/**/*.jpg
+/public/assets/img/**/*.jpeg
+/public/assets/img/**/*.png
+/public/assets/img/**/*.webp
+/public/assets/img/**/*.avif
+/public/assets/img/**/*.JPG
+/public/assets/img/**/*.JPEG
+/public/assets/img/**/*.PNG
+/public/assets/img/**/*.WEBP
+/public/assets/img/**/*.AVIF

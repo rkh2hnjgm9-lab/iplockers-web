@@ -1,0 +1,36 @@
+{
+  "name": "iplockers-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "test": "vitest run",
+    "validate": "tsx scripts/validate.ts",
+    "gen:redirects": "tsx scripts/gen-redirects.ts",
+    "check:build": "tsx scripts/check-build.ts",
+    "prebuild": "npm run validate",
+    "postbuild": "tsx scripts/prune-hidden.ts && npm run check:build"
+  },
+  "dependencies": {
+    "marked": "^15",
+    "next": "16.2.9",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "yaml": "^2",
+    "zod": "^3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "jsdom": "^29.1.1",
+    "tailwindcss": "^4",
+    "tsx": "^4",
+    "typescript": "^5",
+    "vitest": "^3"
+  }
+}

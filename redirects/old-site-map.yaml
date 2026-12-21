@@ -1,0 +1,16 @@
+# 舊站網址 → 新站 RouteKey（單一目標）。zh 為中文版，en 為英文版。
+# /programs.html 固定導 team.funkdation：舊站首頁連結都是 programs.html#funkdation，伺服器看不到 #。
+zh:
+  /: team
+  /index.html: team
+  /about.html: team.about
+  /programs.html: team.funkdation
+  /highlights.html: team.highlights
+  /contact.html: team.contact
+en:
+  /en/: team
+  /en/index.html: team
+  /en/about.html: team.about
+  /en/programs.html: team.funkdation
+  /en/highlights.html: team.highlights
+  /en/contact.html: team.contact

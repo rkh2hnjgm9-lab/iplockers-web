@@ -1,0 +1,5 @@
+home: public
+team: public
+team.about: public
+team.training: hidden
+school.dance: hidden

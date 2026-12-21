@@ -1,0 +1,16 @@
+home: public
+team: public
+team.about: public
+team.highlights: public
+team.funkdation: public
+team.contact: public
+team.training: public
+team.announcements: public
+school: public
+school.rental: public
+school.location: public
+school.dance: hidden
+school.training: hidden
+school.workshops: hidden
+school.coaches: hidden
+school.faq: hidden
