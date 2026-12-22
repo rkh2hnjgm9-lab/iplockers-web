@@ -56,7 +56,7 @@ describe("loaders", () => {
     const team = loadTeam();
     expect(team.announcements).toEqual([]);
     expect(team.pages.training).toEqual({ zh: "", en: "" });
-    expect(team.videos[0].youtube).toBe("CHT5qtki3Lw");
+    expect(team.videos[0].youtube).toMatch(/^[\w-]{11}$/);
     const school = loadSchool();
     expect(school.dance).toEqual([]);
     expect(school.workshops).toEqual([]);

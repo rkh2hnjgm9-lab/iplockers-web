@@ -10,18 +10,15 @@
 `content/visibility.yaml`、`content/site.yaml`、`src/`、`scripts/`、`.github/`。
 隱藏頁面的草稿不會放在這個 repo（這是公開 repo），由 Tony 另外保管。
 
-## 怎麼新增內容
-- **影片**：`content/team/videos.yaml` 加一行，YouTube 可直接貼整條網址。
-- **里程碑／比賽紀錄**：照現有格式新增，**中文與英文必須成對**。
-- **公告**：目前未開放，由 Tony 處理，請不要新增公告檔案。
-- **圖片**：放進 `public/assets/img/`，寬度 ≤ 1800px、≤ 700KB，若要與網站底色融合，底色用米白 `#E8E5DF`。
+## 怎麼更新內容
+用 Claude Code 打開這個資料夾，直接用中文說想改什麼，例如：
+- 「幫我加這支比賽影片：（YouTube 網址）」
+- 「我們拿到○○大賽冠軍，加到經歷裡」
+- 「關於我們的照片換成這張」
 
-## 上線步驟
-1. 開新分支。
-2. 修改內容。
-3. 推送前在終端機執行 `npm run validate && npm run build`，確認沒有錯誤。
-4. 推送並開 Pull Request（PR）。
-5. 檢查（CI）通過，而且只改了夥伴範圍的檔案 → 自動合併、自動上線。若動到 Tony 負責的檔案，會等 Tony 核准。
+Claude 會照 `CLAUDE.md` 修改、檢查，給你看過之後再送出。**你同意送出後，檢查通過就會自動上線**，所以請先確認中英文內容都正確。若動到 Tony 負責的檔案，會等 Tony 核准。
+
+第一次使用前：請 Tony 把你的 GitHub 帳號加入這個 repo，並在電腦安裝 Node.js 20 以上和 GitHub CLI（`gh`），再執行 `gh auth login` 登入。
 
 ## 做錯了怎麼辦
 在 GitHub 找到那個 PR，按「Revert」，會產生一個回復用的 PR，合併即還原。
