@@ -23,6 +23,19 @@ Claude 會照 `CLAUDE.md` 修改、檢查，給你看過之後再送出。**你�
 ## 做錯了怎麼辦
 在 GitHub 找到那個 PR，按「Revert」，會產生一個回復用的 PR，合併即還原。
 
+## 版本號規則
+夥伴更新內容不編版本號，看 PR 編號（例如 #12）。版本號只用在網站本身的改版，由 Tony 管：
+
+| 情況 | 版本號 | 例子 |
+|---|---|---|
+| 正式上線 | `1.0.0` | 第一次公開 |
+| 大改版 | 第一碼加 1，後兩碼歸零 | 整站重新設計 → `2.0.0` |
+| 新功能、新頁面 | 第二碼加 1，第三碼歸零 | 開放舞蹈課頁 → `1.1.0` |
+| 修正、小調整 | 第三碼加 1 | 修跑版 → `1.0.1` |
+| 夥伴更新內容 | 不變 | 加影片、改文字 |
+
+上線前維持 `0.1.0`。改版時在該次 PR 執行 `npm version <版本號> --no-git-tag-version`（會同時更新 `package.json` 與 `package-lock.json`），合併後在 `main` 的那個 commit 加上標籤 `v<版本號>` 並推送。
+
 ## 給維護者（Tony）的備註
 - **Step 8 的硬性前提**：`main` 必須用 **ruleset**（Settings → Rules → Rulesets）保護，缺一不可，否則 `gh pr merge --auto` 會立刻合併，等於沒有把關：
   - Required approvals = 0，但開啟「Require review from Code Owners」
