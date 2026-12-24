@@ -1,4 +1,4 @@
-# 順序即顯示順序（比賽紀錄在前、活動紀錄在後）。date 只知年份，統一記 01-01。
+# 新影片放在同類最上面；順序即顯示順序（比賽紀錄在前、活動紀錄在後）。date 只知年份，統一記 01-01。
 - { title: { zh: 2025 比賽紀錄, en: 2025 Competition Highlights }, youtube: CHT5qtki3Lw, date: "2025-01-01", category: battle }
 - { title: { zh: 2024 比賽紀錄, en: 2024 Competition Highlights }, youtube: cgghLx22BzM, date: "2024-01-01", category: battle }
 - { title: { zh: 2024・Crew Battle Final, en: 2024・Crew Battle Final }, youtube: zEKmDwVlS-k, date: "2024-01-01", category: battle }
