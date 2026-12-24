@@ -45,3 +45,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: gh pr merge --disable-auto "${{ github.event.pull_request.number }}" || true
+      # guard 是 main 的必要檢查：範圍外的 PR 在此失敗，只有 Tony（管理員）能略過並合併
+      - name: 範圍外的檔案需要 Tony 核准
+        if: steps.classify.outputs.result != 'auto'
+        run: |
+          echo "::error::這個 PR 動到夥伴範圍以外的檔案，需要 Tony 核准後由 Tony 合併。"
+          exit 1

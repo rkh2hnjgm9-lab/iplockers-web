@@ -39,14 +39,16 @@ Claude 會照 `CLAUDE.md` 修改、檢查，給你看過之後再送出。**你�
 上線前維持 `0.1.0`。改版時在該次 PR 執行 `npm version <版本號> --no-git-tag-version`（會同時更新 `package.json` 與 `package-lock.json`），合併後在 `main` 的那個 commit 加上標籤 `v<版本號>` 並推送。
 
 ## 給維護者（Tony）的備註
-- **Step 8 的硬性前提**：`main` 必須用 **ruleset**（Settings → Rules → Rulesets）保護，缺一不可，否則 `gh pr merge --auto` 會立刻合併，等於沒有把關：
+- **保護規則（2026-12-24 已設定，名稱 `protect-main`）**：`main` 必須用 **ruleset**（Settings → Rules → Rulesets）保護，缺一不可，否則 `gh pr merge --auto` 會立刻合併，等於沒有把關：
   - Required approvals = 0，但開啟「Require review from Code Owners」
   - 開啟「Dismiss stale approvals when new commits are pushed」
-  - 開啟「Require approval of the most recent reviewable push」
-  - Required status check = CI 的 `build` job
+  - **不要**開「Require approval of the most recent reviewable push」：實測會連夥伴範圍的 PR 一起擋住，無法自動上線
+  - Required status checks = `build`（CI）與 `guard`（範圍外的檔案會讓它失敗）
+  - Bypass list 加入 Repository admin（僅限 PR），Tony 才能合併範圍外的 PR
   - 允許 auto-merge（Settings → General → Allow auto-merge）
   - 關閉「Allow GitHub Actions to create and approve pull requests」（Settings → Actions → General）
 - 修改 `.github/workflows/*` 的 PR 會跑它自己版本的 workflow；真正擋住它的是分支保護加上 CODEOWNERS 的 `*` 規則（需 Tony 審核）。
+- 合併範圍外的 PR：看過內容後執行 `gh pr merge <編號> --squash --admin`，或在 PR 頁面勾選略過規則再合併。
 - 本機測試：`npm test`；建置：`npm run build`（含 validate、prune-hidden、check:build）。
 - CI 以 `CI=true` 建置，公開頁內容若含 `TODO(` 會報錯。**在 main 通過 CI 之前，Tony 必須先填完所有 `TODO(Tony)` 佔位內容。**
 - 自動合併由 `.github/workflows/auto-merge.yml` 判斷（`scripts/guard-pr.ts`），僅在 base 分支程式碼執行，不執行 PR 自帶程式，也略過 fork 的 PR。
