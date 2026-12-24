@@ -2,6 +2,8 @@
 
 靜態網站，用 Next.js 製作。這份說明給人看；給 Claude 的版本在 `CLAUDE.md`。
 
+程式碼：https://github.com/rkh2hnjgm9-lab/iplockers-web
+
 ## 夥伴可以改什麼
 - `content/team/`：影片、里程碑、比賽紀錄、舞團頁文字
 - `public/assets/img/`：圖片
